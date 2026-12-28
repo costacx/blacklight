@@ -2,6 +2,10 @@
 
 **A blacklight theatre skill for AI agents.** A black stage, fluorescent paint and an ultraviolet lamp. What has no paint does not exist, so puppets float, lose their head, juggle it and put it on again. A torch finds things in the dark, and a pot of paint makes the words appear. All in code: no image generator and no footage.
 
+<p align="center"><a href="https://skillshubmcp.com/en/skill/videos/"><img src="https://raw.githubusercontent.com/costacx/claymation/main/media/skillshub-videos-en.jpg" width="800" alt="SkillsHub MCP: Claude skills for making videos. Styles, skills and tools to create, animate and edit"></a></p>
+
+<p align="center"><b>Looking for many more styles?</b> Visit <a href="https://skillshubmcp.com/en/skill/videos/">SkillsHub MCP</a>: visual styles, skills and tools to create, animate and edit videos with Claude, each one with its own page.</p>
+
 <p align="center"><img src="media/demo.webp" width="300" alt="An ultraviolet torch finds the head of a robot in the dark. Its pieces fly in, it juggles, sneezes and falls apart, rides a wheel and throws paint that shows the signature"></p>
 
 <p align="center"><a href="media/demo.mp4">Watch the full video with sound</a></p>
@@ -109,3 +113,9 @@ They install the same way: `npx skills add costacx/<name>`.
 Made by Ricardo Xalma, [CostaCX](https://costacx.com).
 
 MIT licensed. See [NOTICE](NOTICE.md) for three.js, the font and the CostaCX brand.
+
+## ¿Hablas español?
+
+<p align="center"><a href="https://skillshubmcp.com/skill/videos/"><img src="https://raw.githubusercontent.com/costacx/claymation/main/media/skillshub-videos-es.jpg" width="800" alt="SkillsHub MCP: skills de Claude para hacer vídeos. Estilos, skills y herramientas para crear, animar y editar"></a></p>
+
+<p align="center"><b>¿Buscas muchos más estilos?</b> Entra en <a href="https://skillshubmcp.com/skill/videos/">SkillsHub MCP</a>: estilos visuales, skills y herramientas para crear, animar y editar vídeos con Claude, cada uno con su ficha.</p>
